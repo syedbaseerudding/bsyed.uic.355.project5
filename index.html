@@ -1,252 +1,386 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html>
-  <head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AR Semiotic Icons</title>
+
+    <!-- A-Frame -->
     <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+
+    <!-- AR.js -->
     <script src="https://raw.githack.com/AR-js-org/AR.js/3.4.5/aframe/build/aframe-ar.js"></script>
-  </head>
 
-  <body style="margin: 0px; overflow: hidden;">
+</head>
 
-    <a-scene embedded arjs>
+<body style="margin: 0; overflow: hidden;">
 
-      <!-- ================================= -->
-      <!-- ICON 01: INITIATIVE               -->
-      <!-- ================================= -->
+<a-scene
+    embedded
+    vr-mode-ui="enabled: false"
+    renderer="antialias: true; alpha: true"
+    arjs="sourceType: webcam; debugUIEnabled: false;">
 
-      <a-marker type="pattern" url="Assets/pattern-SemioticIcon-01.patt">
+    <!-- ================================= -->
+    <!-- ICON 01: INITIATIVE               -->
+    <!-- ================================= -->
+
+    <a-marker
+        type="pattern"
+        url="Assets/pattern-SemioticIcon-01.patt">
 
         <!-- Rising object -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.1 0; dir: alternate; loop: true; dur: 1400; easing: easeInOutSine">
+        <a-entity
+            position="0 0.5 0"
+            animation__hop="
+                property: position;
+                from: 0 0.5 0;
+                to: 0 1.1 0;
+                dir: alternate;
+                loop: true;
+                dur: 1400;
+                easing: easeInOutSine">
 
-          <a-sphere radius="0.12"
-                    color="#41419B"
-                    animation__pulse="property: scale; from: 0.8 0.8 0.8; to: 1.3 1.3 1.3; dir: alternate; loop: true; dur: 900">
-          </a-sphere>
+            <a-sphere
+                radius="0.12"
+                color="#41419B"
+                animation__pulse="
+                    property: scale;
+                    from: 0.8 0.8 0.8;
+                    to: 1.3 1.3 1.3;
+                    dir: alternate;
+                    loop: true;
+                    dur: 900">
+            </a-sphere>
 
-          <a-torus radius="0.22"
-                   radius-tubular="0.015"
-                   color="#000000">
-          </a-torus>
+            <a-torus
+                radius="0.22"
+                radius-tubular="0.015"
+                color="#000000">
+            </a-torus>
 
         </a-entity>
 
-        <!-- Text -->
+        <!-- Visible text -->
         <a-entity position="0 1.35 0" rotation="-90 0 0">
-          <a-text value="BEGIN"
-                  align="center"
-                  color="#41419B"
-                  scale="1.5 1.5 1.5"
-                  side="double">
-          </a-text>
+
+            <a-text
+                value="BEGIN"
+                align="center"
+                anchor="center"
+                color="#41419B"
+                width="4"
+                scale="1.5 1.5 1.5"
+                side="double">
+            </a-text>
+
         </a-entity>
 
-      </a-marker>
+    </a-marker>
 
 
-      <!-- ================================= -->
-      <!-- ICON 02: MENTAL DRAIN             -->
-      <!-- ================================= -->
+    <!-- ================================= -->
+    <!-- ICON 02: MENTAL DRAIN             -->
+    <!-- ================================= -->
 
-      <a-marker type="pattern" url="Assets/pattern-SemioticIcon-02.patt">
+    <a-marker
+        type="pattern"
+        url="Assets/pattern-SemioticIcon-02.patt">
 
         <!-- Pulsating waveforms -->
         <a-entity position="0 0.5 0">
 
-          <a-torus position="-0.3 0 0"
-                   radius="0.15"
-                   radius-tubular="0.015"
-                   color="#000000"
-                   animation="property: scale; from: 0.7 0.7 0.7; to: 1.3 1.3 1.3; dir: alternate; loop: true; dur: 1100">
-          </a-torus>
+            <a-torus
+                position="-0.3 0 0"
+                radius="0.15"
+                radius-tubular="0.015"
+                color="#000000"
+                animation="
+                    property: scale;
+                    from: 0.7 0.7 0.7;
+                    to: 1.3 1.3 1.3;
+                    dir: alternate;
+                    loop: true;
+                    dur: 1100">
+            </a-torus>
 
-          <a-torus radius="0.15"
-                   radius-tubular="0.015"
-                   color="#41419B"
-                   animation="property: scale; from: 1.3 1.3 1.3; to: 0.7 0.7 0.7; dir: alternate; loop: true; dur: 1100">
-          </a-torus>
+            <a-torus
+                radius="0.15"
+                radius-tubular="0.015"
+                color="#41419B"
+                animation="
+                    property: scale;
+                    from: 1.3 1.3 1.3;
+                    to: 0.7 0.7 0.7;
+                    dir: alternate;
+                    loop: true;
+                    dur: 1100">
+            </a-torus>
 
-          <a-torus position="0.3 0 0"
-                   radius="0.15"
-                   radius-tubular="0.015"
-                   color="#000000"
-                   animation="property: scale; from: 0.7 0.7 0.7; to: 1.3 1.3 1.3; dir: alternate; loop: true; dur: 1600">
-          </a-torus>
+            <a-torus
+                position="0.3 0 0"
+                radius="0.15"
+                radius-tubular="0.015"
+                color="#000000"
+                animation="
+                    property: scale;
+                    from: 0.7 0.7 0.7;
+                    to: 1.3 1.3 1.3;
+                    dir: alternate;
+                    loop: true;
+                    dur: 1600">
+            </a-torus>
 
         </a-entity>
 
-        <!-- Text -->
+        <!-- Visible text -->
         <a-entity position="0 1.25 0" rotation="-90 0 0">
-          <a-text value="THINK AGAIN"
-                  align="center"
-                  color="#41419B"
-                  scale="1.2 1.2 1.2"
-                  side="double">
-          </a-text>
-        </a-entity>
 
-      </a-marker>
-
-
-      <!-- ================================= -->
-      <!-- ICON 03: URGENCY AND GUILT        -->
-      <!-- ================================= -->
-
-      <a-marker type="pattern" url="Assets/pattern-SemioticIcon-03.patt">
-
-        <!-- Parent Entity: Spinning and hopping -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
-
-          <!-- Text rotates horizontally -->
-          <a-entity rotation="-90 0 0">
-
-            <a-text value="HURRY"
-                    align="center"
-                    color="#41419B"
-                    scale="2 2 2"
-                    side="double">
+            <a-text
+                value="THINK AGAIN"
+                align="center"
+                anchor="center"
+                color="#41419B"
+                width="4"
+                scale="1.2 1.2 1.2"
+                side="double">
             </a-text>
 
-            <!-- Shadow text -->
-            <a-text value="FOCUS"
+        </a-entity>
+
+    </a-marker>
+
+
+    <!-- ================================= -->
+    <!-- ICON 03: URGENCY AND GUILT        -->
+    <!-- ================================= -->
+
+    <a-marker
+        type="pattern"
+        url="Assets/pattern-SemioticIcon-03.patt">
+
+        <!-- Spinning and hopping text -->
+        <a-entity
+            position="0 0.5 0"
+            animation__hop="
+                property: position;
+                from: 0 0.5 0;
+                to: 0 1.2 0;
+                dir: alternate;
+                loop: true;
+                dur: 1200;
+                easing: easeInOutSine"
+            animation__spin="
+                property: rotation;
+                to: 0 360 0;
+                loop: true;
+                dur: 3000;
+                easing: linear">
+
+            <a-entity rotation="-90 0 0">
+
+                <a-text
+                    value="HURRY"
                     align="center"
+                    anchor="center"
+                    color="#41419B"
+                    width="4"
+                    scale="2 2 2"
+                    side="double">
+                </a-text>
+
+                <!-- Shadow text -->
+                <a-text
+                    value="FOCUS"
+                    align="center"
+                    anchor="center"
                     color="#000000"
                     position="0 0 -0.05"
+                    width="4"
                     scale="2 2 2"
                     side="double">
-            </a-text>
+                </a-text>
 
-          </a-entity>
+            </a-entity>
 
         </a-entity>
 
-      </a-marker>
+    </a-marker>
 
 
-      <!-- ================================= -->
-      <!-- ICON 04: LOST TIME                -->
-      <!-- ================================= -->
+    <!-- ================================= -->
+    <!-- ICON 04: LOST TIME                -->
+    <!-- ================================= -->
 
-      <a-marker type="pattern" url="Assets/pattern-SemioticIcon-04.patt">
+    <a-marker
+        type="pattern"
+        url="Assets/pattern-SemioticIcon-04.patt">
 
         <!-- Clock -->
         <a-entity position="0 0.6 0">
 
-          <!-- Clock outline -->
-          <a-torus radius="0.4"
-                   radius-tubular="0.025"
-                   color="#000000">
-          </a-torus>
+            <!-- Clock outline -->
+            <a-torus
+                radius="0.4"
+                radius-tubular="0.025"
+                color="#000000">
+            </a-torus>
 
-          <!-- Clock center -->
-          <a-sphere radius="0.055"
-                    color="#CCCCCC">
-          </a-sphere>
+            <!-- Clock center -->
+            <a-sphere
+                radius="0.055"
+                color="#CCCCCC">
+            </a-sphere>
 
-          <!-- Clock hand -->
-          <a-entity animation__hands="property: rotation; to: 0 0 360; loop: true; dur: 4000; easing: linear">
+            <!-- Clock hand -->
+            <a-entity
+                animation__hands="
+                    property: rotation;
+                    to: 0 0 360;
+                    loop: true;
+                    dur: 4000;
+                    easing: linear">
 
-            <a-box position="0 0.15 0"
-                   width="0.025"
-                   height="0.3"
-                   depth="0.025"
-                   color="#41419B">
-            </a-box>
+                <a-box
+                    position="0 0.15 0"
+                    width="0.025"
+                    height="0.3"
+                    depth="0.025"
+                    color="#41419B">
+                </a-box>
 
-          </a-entity>
+            </a-entity>
 
-          <!-- Second hand -->
-          <a-entity animation__seconds="property: rotation; to: 0 0 -360; loop: true; dur: 1000; easing: linear">
+            <!-- Second hand -->
+            <a-entity
+                animation__seconds="
+                    property: rotation;
+                    to: 0 0 -360;
+                    loop: true;
+                    dur: 1000;
+                    easing: linear">
 
-            <a-box position="0 0.2 0.02"
-                   width="0.012"
-                   height="0.4"
-                   depth="0.015"
-                   color="#000000">
-            </a-box>
+                <a-box
+                    position="0 0.2 0.02"
+                    width="0.012"
+                    height="0.4"
+                    depth="0.015"
+                    color="#000000">
+                </a-box>
 
-          </a-entity>
+            </a-entity>
 
         </a-entity>
 
-        <!-- Fading text -->
+        <!-- Visible fading text -->
         <a-entity position="0 1.25 0" rotation="-90 0 0">
-          <a-text value="TIME"
-                  align="center"
-                  color="#41419B"
-                  scale="1.5 1.5 1.5"
-                  side="double"
-                  animation="property: material.opacity; from: 1; to: 0.2; dir: alternate; loop: true; dur: 1800">
-          </a-text>
+
+            <a-text
+                value="TIME"
+                align="center"
+                anchor="center"
+                color="#41419B"
+                width="4"
+                scale="1.5 1.5 1.5"
+                side="double"
+                animation="
+                    property: material.opacity;
+                    from: 1;
+                    to: 0.2;
+                    dir: alternate;
+                    loop: true;
+                    dur: 1800">
+            </a-text>
+
         </a-entity>
 
-      </a-marker>
+    </a-marker>
 
 
-      <!-- ================================= -->
-      <!-- ICON 05: DISTRACTION              -->
-      <!-- ================================= -->
+    <!-- ================================= -->
+    <!-- ICON 05: DISTRACTION              -->
+    <!-- ================================= -->
 
-      <a-marker type="pattern" url="Assets/pattern-SemioticIcon-05.patt">
+    <a-marker
+        type="pattern"
+        url="Assets/pattern-SemioticIcon-05.patt">
 
         <!-- Orbiting objects -->
-        <a-entity position="0 0.6 0"
-                  animation__orbit="property: rotation; to: 0 0 360; loop: true; dur: 3500; easing: linear">
+        <a-entity
+            position="0 0.6 0"
+            animation__orbit="
+                property: rotation;
+                to: 0 0 360;
+                loop: true;
+                dur: 3500;
+                easing: linear">
 
-          <!-- Sphere -->
-          <a-sphere position="0.35 0.15 0"
-                    radius="0.09"
-                    color="#41419B">
-          </a-sphere>
+            <!-- Sphere -->
+            <a-sphere
+                position="0.35 0.15 0"
+                radius="0.09"
+                color="#41419B">
+            </a-sphere>
 
-          <!-- Rotating cube -->
-          <a-box position="-0.3 0.1 0"
-                 width="0.13"
-                 height="0.13"
-                 depth="0.13"
-                 color="#000000"
-                 animation="property: rotation; to: 360 360 360; loop: true; dur: 1800">
-          </a-box>
+            <!-- Rotating cube -->
+            <a-box
+                position="-0.3 0.1 0"
+                width="0.13"
+                height="0.13"
+                depth="0.13"
+                color="#000000"
+                animation="
+                    property: rotation;
+                    to: 360 360 360;
+                    loop: true;
+                    dur: 1800">
+            </a-box>
 
-          <!-- Cone -->
-          <a-cone position="0 0.2 -0.35"
-                  radius-bottom="0.1"
-                  radius-top="0"
-                  height="0.2"
-                  color="#41419B">
-          </a-cone>
+            <!-- Cone -->
+            <a-cone
+                position="0 0.2 -0.35"
+                radius-bottom="0.1"
+                radius-top="0"
+                height="0.2"
+                color="#41419B">
+            </a-cone>
 
-          <!-- Orbit ring -->
-          <a-torus radius="0.5"
-                   radius-tubular="0.012"
-                   color="#000000">
-          </a-torus>
+            <!-- Orbit ring -->
+            <a-torus
+                radius="0.5"
+                radius-tubular="0.012"
+                color="#000000">
+            </a-torus>
 
         </a-entity>
 
-        <!-- Text Rendering Test -->
-        <a-entity position="0 0.75 0" rotation="-90 0 0">
-        
-          <a-text
-            value="TEST"
-            align="center"
-            color="#FF0000"
-            scale="1.5 1.5 1.5"
-            side="double"
-            font="https://cdn.aframe.io/fonts/Roboto-msdf.json"
-            font-image="https://cdn.aframe.io/fonts/Roboto-msdf.png">
-          </a-text>
-        
+        <!-- Visible text -->
+        <a-entity position="0 1.1 0" rotation="-90 0 0">
+
+            <a-text
+                value="DISTRACTION"
+                align="center"
+                anchor="center"
+                color="#FF0000"
+                width="4"
+                scale="1.5 1.5 1.5"
+                side="double">
+            </a-text>
+
         </a-entity>
 
+    </a-marker>
 
-      <!-- CAMERA -->
-      <a-entity camera></a-entity>
 
-    </a-scene>
+    <!-- ================================= -->
+    <!-- CAMERA                            -->
+    <!-- ================================= -->
 
-  </body>
+    <a-entity camera></a-entity>
+
+</a-scene>
+
+</body>
 </html>
